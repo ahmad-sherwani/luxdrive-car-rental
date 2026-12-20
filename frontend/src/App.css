@@ -1,0 +1,710 @@
+
+/* ==============================
+   GLOBAL WEBSITE
+============================== */
+
+.website {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #101010;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+  min-height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101010;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #c5a46d;
+}
+
+.nav-links,
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.nav-links a,
+.login-link {
+  color: #c6c3bd;
+  font-size: 13px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.login-link:hover {
+  color: #c5a46d;
+}
+
+.nav-button {
+  background: #c5a46d;
+  color: #111;
+  padding: 13px 22px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+  background: #dfc18e;
+}
+
+.mobile-menu {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+  position: relative;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=90");
+  background-size: cover;
+  background-position: center 58%;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 9, 9, 0.96) 0%,
+    rgba(9, 9, 9, 0.79) 43%,
+    rgba(9, 9, 9, 0.12) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: #c5a46d;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero h1,
+.cta-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.12;
+  font-weight: 500;
+  margin: 25px 0;
+  letter-spacing: -1px;
+}
+
+.hero h1 span,
+.cta-section h2 span {
+  color: #c5a46d;
+}
+
+.hero-content p {
+  max-width: 440px;
+  color: #c4c1bb;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 23px;
+  background: #c5a46d;
+  color: #111;
+  font-size: 12px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.secondary-button {
+  color: #fff;
+  font-size: 12px;
+  border-bottom: 1px solid #c5a46d;
+  padding-bottom: 7px;
+}
+
+.hero-bottom {
+  position: absolute;
+  bottom: 25px;
+  left: 10%;
+  right: 10%;
+  display: flex;
+  justify-content: space-between;
+  color: #b8b4ac;
+  font-size: 9px;
+  letter-spacing: 2px;
+  z-index: 1;
+  gap: 15px;
+}
+
+/* ==============================
+   FEATURES
+============================== */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 38px 8%;
+  background: #181818;
+  border-bottom: 1px solid #292929;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 18px;
+  border-right: 1px solid #333;
+}
+
+.feature:last-child {
+  border: none;
+}
+
+.feature > svg {
+  color: #c5a46d;
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+}
+
+.feature h3 {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.feature p {
+  font-size: 10px;
+  color: #96928b;
+  line-height: 1.5;
+}
+
+/* ==============================
+   CAR COLLECTION
+============================== */
+
+.collection {
+  padding: 100px 9%;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 45px;
+  gap: 25px;
+}
+
+.section-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 500;
+  margin: 15px 0 10px;
+}
+
+.section-heading p {
+  color: #99958e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.view-all {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c5a46d;
+  font-size: 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #c5a46d;
+  white-space: nowrap;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.car-card {
+  min-width: 0;
+  background: #191919;
+  border: 1px solid #303030;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-7px);
+  border-color: #c5a46d;
+}
+
+.car-image {
+  position: relative;
+  height: 225px;
+  overflow: hidden;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.car-card:hover .car-image img {
+  transform: scale(1.06);
+}
+
+.car-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #c5a46d;
+  color: #111;
+  padding: 7px 12px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.car-info {
+  padding: 22px;
+}
+
+.car-brand {
+  display: block;
+  color: #c5a46d;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.car-info h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+.database-car-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-bottom: 18px;
+  color: #aaa69f;
+  font-size: 11px;
+}
+
+.database-car-details span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.database-car-details svg {
+  color: #c5a46d;
+  flex-shrink: 0;
+}
+
+.car-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #29251e, #111);
+  color: #c5a46d;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+
+.cars-message {
+  text-align: center;
+  padding: 45px 20px;
+  color: #c5a46d;
+  font-size: 14px;
+}
+
+.car-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #333;
+  padding-top: 18px;
+  margin-top: 0;
+}
+
+.car-price strong {
+  color: #c5a46d;
+  font-size: 17px;
+}
+
+.car-price span {
+  color: #999;
+  font-size: 11px;
+}
+
+.car-price a {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #555;
+  color: #c5a46d;
+}
+
+.book-car-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 15px;
+  background: #c5a46d;
+  border: none;
+  color: #101010;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-car-button:hover {
+  background: #dfc18e;
+}
+
+.book-car-button:disabled {
+  background: #555;
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+/* ==============================
+   CALL TO ACTION
+============================== */
+
+.cta-section {
+  padding: 90px 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #1e1b17, #111);
+  border-top: 1px solid #302a20;
+}
+
+.cta-section h2 {
+  font-size: clamp(38px, 5vw, 58px);
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+  min-height: 100px;
+  padding: 25px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #303030;
+}
+
+.footer p {
+  color: #888;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links,
+  .nav-actions {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+
+  .features {
+    padding: 35px 5%;
+  }
+
+  .feature {
+    padding: 10px;
+  }
+
+  .collection {
+    padding: 80px 6%;
+  }
+
+  .car-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 590px;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 10px;
+  }
+
+  .feature:nth-child(2) {
+    border-right: none;
+  }
+
+  .feature:nth-child(3) {
+    border-right: 1px solid #333;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 600px) {
+  .navbar {
+    min-height: 70px;
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .hero {
+    min-height: 590px;
+    padding: 55px 7%;
+    background-position: 58% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(9, 9, 9, 0.94),
+      rgba(9, 9, 9, 0.65)
+    );
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 11vw, 55px);
+    line-height: 1.15;
+    margin: 20px 0;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 28px;
+  }
+
+  .primary-button {
+    padding: 14px 18px;
+  }
+
+  .hero-bottom {
+    left: 7%;
+    right: 7%;
+    bottom: 20px;
+    font-size: 7px;
+    letter-spacing: 1px;
+    gap: 10px;
+  }
+
+  .features {
+    padding: 30px 5%;
+    gap: 20px 5px;
+  }
+
+  .feature {
+    padding: 5px;
+    gap: 9px;
+    border-right: none;
+  }
+
+  .feature > svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .feature h3 {
+    font-size: 10px;
+  }
+
+  .feature p {
+    font-size: 9px;
+  }
+
+  .collection {
+    padding: 65px 6%;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .car-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .car-image {
+    height: 230px;
+  }
+
+  .car-info {
+    padding: 19px;
+  }
+
+  .database-car-details {
+    gap: 12px;
+  }
+
+  .car-price strong {
+    font-size: 15px;
+  }
+
+  .cta-section {
+    padding: 65px 7%;
+  }
+
+  .cta-section h2 {
+    font-size: 37px;
+  }
+
+  .footer {
+    padding: 25px 7%;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE DEVICES
+============================== */
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .hero-bottom {
+    font-size: 6px;
+  }
+
+  .feature {
+    gap: 6px;
+  }
+
+  .feature h3 {
+    font-size: 9px;
+  }
+
+  .feature p {
+    font-size: 8px;
+  }
+
+  .car-image {
+    height: 200px;
+  }
+
+  .car-info {
+    padding: 15px;
+  }
+}

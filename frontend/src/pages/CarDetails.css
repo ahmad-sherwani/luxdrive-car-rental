@@ -1,0 +1,516 @@
+
+/* =====================================
+   LUXDRIVE - CAR DETAILS PAGE
+===================================== */
+
+.car-details-page {
+  min-height: 100vh;
+  background: #101010;
+  color: #f5f3ef;
+  overflow-x: hidden;
+}
+
+.details-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 7% 80px;
+}
+
+/* BACK BUTTON */
+
+.details-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: transparent;
+  border: none;
+  color: #aaa;
+  margin-bottom: 35px;
+  padding: 10px 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.details-back-button:hover {
+  color: #c5a46d;
+}
+
+/* MAIN LAYOUT */
+
+.details-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 60px;
+  align-items: start;
+}
+
+/* =====================================
+   IMAGE GALLERY
+===================================== */
+
+.details-gallery {
+  min-width: 0;
+}
+
+.details-main-image {
+  width: 100%;
+  height: 480px;
+  position: relative;
+  background: #202020;
+  overflow: hidden;
+}
+
+.details-main-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.details-main-image:hover img {
+  transform: scale(1.025);
+}
+
+.details-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: #c5a46d;
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+}
+
+.details-availability {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 10px 14px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.details-availability.available {
+  background: #c5a46d;
+  color: #101010;
+}
+
+.details-availability.unavailable {
+  background: #922f2f;
+  color: white;
+}
+
+/* THUMBNAILS */
+
+.details-thumbnails {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: #c5a46d #222;
+}
+
+.details-thumbnails button {
+  width: 95px;
+  height: 72px;
+  flex: 0 0 95px;
+  padding: 0;
+  background: #222;
+  border: 1px solid #333;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.details-thumbnails button:hover,
+.details-thumbnails button.selected {
+  border: 2px solid #c5a46d;
+}
+
+.details-thumbnails img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =====================================
+   CAR INFORMATION
+===================================== */
+
+.details-information {
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.details-information .eyebrow {
+  color: #c5a46d;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.details-information h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 16px 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.details-model {
+  color: #999;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* PRICE */
+
+.details-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 28px 0;
+}
+
+.details-price strong {
+  font-size: 32px;
+  color: #c5a46d;
+  font-weight: 600;
+}
+
+.details-price span {
+  color: #999;
+  font-size: 14px;
+}
+
+/* DESCRIPTION */
+
+.details-description {
+  color: #aaa;
+  line-height: 1.9;
+  font-size: 14px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #333;
+}
+
+/* =====================================
+   SPECIFICATIONS
+===================================== */
+
+.details-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  padding: 28px 0;
+  border-bottom: 1px solid #333;
+}
+
+.details-specifications div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+  padding: 18px;
+  background: #191919;
+  border: 1px solid #292929;
+  transition: border-color 0.3s;
+}
+
+.details-specifications div:hover {
+  border-color: #c5a46d;
+}
+
+.details-specifications svg {
+  color: #c5a46d;
+  width: 22px;
+  height: 22px;
+}
+
+.details-specifications span {
+  color: #888;
+  font-size: 12px;
+}
+
+.details-specifications strong {
+  color: #f5f3ef;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   ASSURANCE
+===================================== */
+
+.details-assurance {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 25px 0;
+}
+
+.details-assurance svg {
+  color: #c5a46d;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   BOOKING BUTTON
+===================================== */
+
+.details-book-button {
+  width: 100%;
+  min-height: 56px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #c5a46d;
+  color: #101010;
+  border: 1px solid #c5a46d;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.details-book-button:hover:not(:disabled) {
+  background: transparent;
+  color: #c5a46d;
+}
+
+.details-book-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   LOADING AND ERROR
+===================================== */
+
+.details-message {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: #101010;
+  color: #c5a46d;
+  text-align: center;
+}
+
+.details-message p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.details-message button {
+  padding: 13px 22px;
+  background: #c5a46d;
+  color: #101010;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+  .details-container {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .details-layout {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .details-main-image {
+    height: clamp(300px, 55vw, 460px);
+  }
+
+  .details-information {
+    padding-top: 0;
+  }
+
+  .details-information h1 {
+    font-size: 44px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .details-container {
+    padding: 85px 5% 55px;
+  }
+
+  .details-back-button {
+    margin-bottom: 20px;
+    font-size: 12px;
+  }
+
+  .details-layout {
+    gap: 28px;
+  }
+
+  /* IMAGE */
+
+  .details-main-image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    min-height: 210px;
+    max-height: 320px;
+  }
+
+  .details-availability {
+    top: 12px;
+    left: 12px;
+    padding: 8px 10px;
+    font-size: 9px;
+  }
+
+  /* THUMBNAILS */
+
+  .details-thumbnails {
+    gap: 9px;
+    margin-top: 12px;
+  }
+
+  .details-thumbnails button {
+    width: 76px;
+    height: 58px;
+    flex-basis: 76px;
+  }
+
+  /* INFORMATION */
+
+  .details-information h1 {
+    font-size: 36px;
+    margin: 12px 0 7px;
+  }
+
+  .details-information .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+
+  .details-model {
+    font-size: 13px;
+  }
+
+  .details-price {
+    margin: 20px 0;
+  }
+
+  .details-price strong {
+    font-size: 29px;
+  }
+
+  .details-description {
+    font-size: 13px;
+    line-height: 1.8;
+    padding-bottom: 20px;
+  }
+
+  /* SPECIFICATION CARDS */
+
+  .details-specifications {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 22px 0;
+  }
+
+  .details-specifications div {
+    padding: 15px 12px;
+    gap: 8px;
+  }
+
+  .details-specifications svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .details-specifications span {
+    font-size: 11px;
+  }
+
+  .details-specifications strong {
+    font-size: 13px;
+  }
+
+  /* ASSURANCE */
+
+  .details-assurance {
+    font-size: 12px;
+    margin: 20px 0;
+  }
+
+  /* BOOKING */
+
+  .details-book-button {
+    min-height: 54px;
+    font-size: 13px;
+    padding: 15px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 360px) {
+  .details-container {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .details-information h1 {
+    font-size: 31px;
+  }
+
+  .details-main-image {
+    min-height: 190px;
+  }
+
+  .details-specifications div {
+    padding: 13px 9px;
+  }
+
+  .details-price strong {
+    font-size: 26px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .details-main-image img,
+  .details-specifications div,
+  .details-book-button {
+    transition: none;
+  }
+}
